@@ -1,468 +1,277 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" dir="ltr" data-lang="en">
 
 <head>
-	<meta charset="utf-8" />
-	<title>Apexo | Open Source Dental Practice Management</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-	<script src="https://cdn.tailwindcss.com"></script>
-	<link rel="icon" type="image/x-icon" href="fav.png" />
-	<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;800&display=swap"
-		rel="stylesheet">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<title>Apexo — open-source dental practice management</title>
+	<meta name="description" content="A free, open-source, offline-first dental practice manager. Your clinic, your data, your server.">
+	<meta name="theme-color" content="#07080B">
+	<meta name="color-scheme" content="dark">
 
-	<style>
-		body {
-			font-family: 'Plus Jakarta Sans', sans-serif;
-			background-color: #020617;
-			color: #f8fafc;
-		}
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Apexo">
+	<meta property="og:title" content="Apexo — open-source dental practice management">
+	<meta property="og:description" content="A free, open-source, offline-first dental practice manager. Your clinic, your data, your server.">
+	<meta property="og:url" content="https://apexo.app/">
+	<meta property="og:image" content="https://apexo.app/assets/images/logo_2x.png">
+	<meta name="twitter:card" content="summary_large_image">
 
-		.store-badge {
-			display: inline-flex;
-			align-items: center;
-			background-color: #fff;
-			color: #000;
-			padding: 8px 16px;
-			border-radius: 8px;
-			text-decoration: none;
-			transition: transform 0.2s ease, background-color 0.2s ease;
-			min-width: 220px;
-			height: 64px;
-			border: 1px solid #333;
-		}
+	<link rel="icon" type="image/png" href="fav.png">
+	<link rel="apple-touch-icon" href="fav.png">
 
-		.store-badge img {
-			height: 40px;
-			margin-right: 10px;
-		}
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet"
+		href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;600;700&family=Vazirmatn:wght@300..700&family=Noto+Nastaliq+Urdu:wght@400..700&display=swap">
 
-		.store-badge:hover {
-			transform: scale(1.02);
-			background-color: #1a1a1a;
-			color: #fff;
-		}
+	<link rel="stylesheet" href="assets/css/site.css">
 
-		.badge-text-top {
-			font-size: 10px;
-			font-weight: 500;
-			line-height: 1;
-			text-transform: uppercase;
-			letter-spacing: 0.5px;
-			margin-bottom: 2px;
-		}
-
-		.badge-text-bottom {
-			font-size: 15px;
-			font-weight: 600;
-			line-height: 1;
-		}
-
-		.feature-card {
-			background: rgba(30, 41, 59, 0.2);
-			border: 1px solid rgba(255, 255, 255, 0.03);
-			transition: all 0.3s ease;
-		}
-
-		.feature-card:hover {
-			border-color: rgba(245, 158, 11, 0.3);
-			background: rgba(30, 41, 59, 0.4);
-		}
-
-		.glass-panel {
-			background: linear-gradient(180deg, rgba(30, 41, 59, 0.4) 0%, rgba(2, 6, 23, 0) 100%);
-			border: 1px solid rgba(255, 255, 255, 0.05);
-		}
-
-		/* Basic Responsive Logic */
-		.mobile-only {
-			display: none;
-		}
-
-		.desktop-only {
-			display: block;
-		}
-
-		@media (max-width: 620px) {
-			.mobile-only {
-				display: block;
-			}
-
-			.desktop-only {
-				display: none;
-			}
-		}
-
-		.current-platform {
-			border: 2px solid #f59e0b !important;
-			box-shadow: 0 0 15px rgba(245, 158, 11, 0.4);
-			transform: scale(1.02);
-		}
-	</style>
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "SoftwareApplication",
+		"name": "Apexo",
+		"applicationCategory": "BusinessApplication",
+		"operatingSystem": "Windows, macOS, iOS, Android, Web",
+		"description": "Free, open-source, offline-first dental practice management. Runs on your own server.",
+		"offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+		"license": "https://www.gnu.org/licenses/gpl-3.0.html",
+		"url": "https://apexo.app/"
+	}
+	</script>
 </head>
 
-<body class="antialiased">
-	<nav class="fixed top-0 w-full z-50 bg-[#020617]/90 backdrop-blur-md border-b border-white/5">
-		<div class="container mx-auto px-6 h-16 flex justify-between items-center">
-			<div class="flex items-center gap-3">
-				<img src="assets/images/logo_white_2x.png" alt="Apexo Logo" class="h-8 w-auto">
+<body>
+	<a class="skip" href="#stage" data-i18n="skip">Skip to content</a>
+
+	<div class="app" id="app">
+
+		<header class="topbar">
+			<a class="brand" href="/" aria-label="Apexo — home">
+				<img class="brand__logo" src="assets/images/logo_white.png" alt="Apexo" width="625" height="109">
+				<span class="brand__ver" id="versionChip" aria-hidden="true">v0.17.1</span>
+			</a>
+
+			<div class="topbar__end">
+				<div class="lang" id="lang">
+					<button class="lang__btn" id="langBtn" type="button" aria-haspopup="listbox" aria-expanded="false"
+						aria-controls="langPanel" aria-label="Language">
+						<svg class="i-globe" viewBox="0 0 20 20" aria-hidden="true">
+							<circle cx="10" cy="10" r="7.1" />
+							<ellipse cx="10" cy="10" rx="3" ry="7.1" />
+							<path d="M3.2 7.4h13.6M3.2 12.6h13.6" />
+						</svg>
+						<span class="lang__native" id="langNative">English</span>
+						<span class="lang__code" id="langCode">EN</span>
+						<svg class="i-chev" viewBox="0 0 12 12" aria-hidden="true">
+							<path d="M2.5 4.5 6 8l3.5-3.5" />
+						</svg>
+					</button>
+					<div class="lang__panel" id="langPanel" role="listbox" aria-label="Language" hidden></div>
+				</div>
+
+				<nav class="nav" id="nav">
+					<a href="https://docs.apexo.app" data-i18n="navDocs">Docs</a>
+					<a href="https://demo.apexo.app" data-i18n="navDemo">Demo</a>
+					<a href="https://apexo.app/changelog" data-i18n="navChangelog">Changelog</a>
+					<a href="https://github.com/elselawi/apexo" data-i18n="navGithub">GitHub</a>
+				</nav>
+
+				<button class="menuBtn" id="menuBtn" type="button" aria-haspopup="dialog" aria-expanded="false"
+					aria-controls="menu">
+					<span class="menuBtn__box"><i></i><i></i></span>
+					<span class="menuBtn__txt" data-i18n="menu">Menu</span>
+				</button>
 			</div>
-			<!-- Hamburger button for mobile -->
-			<button id="mobile-menu-button" class="md:hidden text-slate-400 hover:text-amber-500 transition">
-				<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-					<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-				</svg>
-			</button>
-			<!-- Desktop menu -->
-			<div class="hidden md:flex gap-6 text-xs font-bold uppercase tracking-widest text-slate-400">
-				<a href="https://docs.apexo.app" class="hover:text-amber-500 transition">Docs</a>
-				<a href="https://demo.apexo.app" class="hover:text-amber-500 transition">Demo</a>
-				<a href="https://apexo.app/changelog" class="hover:text-amber-500 transition">Changelog</a>
-				<a href="https://github.com/elselawi/apexo" class="hover:text-amber-500 transition">Github</a>
-				<a href="#download"
-					class="text-amber-500 border border-amber-500/30 px-4 py-1.5 rounded-md hover:bg-amber-500 hover:text-black transition">
-					Get started
-				</a>
+		</header>
+
+		<main class="stage" id="stage" tabindex="0" role="region" aria-roledescription="carousel"
+			aria-label="Apexo features">
+
+			<div class="bg" aria-hidden="true">
+				<div class="bg__aura"></div>
+				<div class="bg__grid"></div>
+				<div class="bg__word" dir="ltr">APEXO</div>
+				<div class="bg__glow"></div>
+				<div class="bg__grain"></div>
 			</div>
-			<!-- Mobile menu -->
-			<div id="mobile-menu" class="hidden absolute top-16 left-0 w-full bg-[#020617]/95 backdrop-blur-md border-b border-white/5 md:hidden">
-				<div class="container mx-auto px-6 py-4 flex flex-col gap-4 text-xs font-bold uppercase tracking-widest text-slate-400">
-					<a href="https://docs.apexo.app" class="hover:text-amber-500 transition py-2">Docs</a>
-					<a href="https://demo.apexo.app" class="hover:text-amber-500 transition py-2">Demo</a>
-					<a href="https://apexo.app/changelog" class="hover:text-amber-500 transition py-2">Changelog</a>
-					<a href="https://github.com/elselawi/apexo" class="hover:text-amber-500 transition py-2">Github</a>
-					<a href="#download"
-						class="text-amber-500 border border-amber-500/30 px-4 py-2 rounded-md hover:bg-amber-500 hover:text-black transition text-center">
-						Get started
-					</a>
-				</div>
-			</div>
-		</div>
-	</nav>
 
-	<section class="pt-32 pb-12">
-		<div class="container mx-auto px-6 text-center">
-			<h1
-				class="text-5xl md:text-7xl font-extrabold tracking-tighter mb-6 bg-clip-text text-transparent bg-gradient-to-b from-white to-slate-500">
-				<b style="color: #f59e0b;">Free</b> Dental PMS
-			</h1>
-			<p class="text-slate-400 text-lg mb-12 max-w-2xl mx-auto">
-				An open-source, offline-first dental practice manager designed for speed, privacy, and clinical
-				precision.
-			</p>
-
-			<div class="relative max-w-5xl mx-auto px-4">
-				<div
-					class="rounded-2xl border border-white/10 shadow-2xl shadow-amber-500/5 overflow-hidden bg-slate-900">
-					<video alt="Apexo Dashboard" class="w-full h-auto opacity-90 desktop-only" autoplay loop muted
-						playsinline>
-						<source src="./assets/images/apexo.mp4" type="video/mp4">
-						Your browser does not support the video tag.
-					</video>
-					<video alt="Apexo Dashboard" class="w-full h-auto opacity-90 mobile-only" autoplay loop muted
-						playsinline>
-						<source src="./assets/images/apexo-mobile.mp4" type="video/mp4">
-						Your browser does not support the video tag.
-					</video>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<section id="features" class="py-16">
-		<div class="container mx-auto px-6">
-			<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-
-				<div class="feature-card p-5 rounded-xl">
-					<img src="/assets/svg/calendar.svg" width="100%" />
-					<h3 class="text-sm font-bold text-white mb-1">Calendar</h3>
-					<p class="text-[11px] text-slate-500 leading-snug">Optimized scheduling for high-traffic clinics.
-					</p>
-				</div>
-
-				<div class="feature-card p-5 rounded-xl">
-					<img src="/assets/svg/pt-management.svg" width="100%" />
-					<h3 class="text-sm font-bold text-white mb-1">Patients</h3>
-					<p class="text-[11px] text-slate-500 leading-snug">Comprehensive medical & dental record tracking.
-					</p>
-				</div>
-
-				<div class="feature-card p-5 rounded-xl">
-					<img src="/assets/svg/stats.svg" width="100%" />
-					<h3 class="text-sm font-bold text-white mb-1">Statistics</h3>
-					<p class="text-[11px] text-slate-500 leading-snug">Automated financial reports and clinic health.
-					</p>
-				</div>
-
-				<div class="feature-card p-5 rounded-xl">
-					<img src="/assets/svg/sync.svg" width="100%" />
-					<h3 class="text-sm font-bold text-white mb-1">Sync</h3>
-					<p class="text-[11px] text-slate-500 leading-snug">Instant data mirroring across all endpoints.</p>
-				</div>
-
-				<div class="feature-card p-5 rounded-xl">
-					<img src="/assets/svg/offline.svg" width="100%" />
-					<h3 class="text-sm font-bold text-white mb-1">Offline</h3>
-					<p class="text-[11px] text-slate-500 leading-snug">Local-first data. No internet? No problem.</p>
-				</div>
-
-				<div class="feature-card p-5 rounded-xl">
-					<img src="/assets/svg/languages.svg" width="100%" />
-					<h3 class="text-sm font-bold text-white mb-1">Multilingual</h3>
-					<p class="text-[11px] text-slate-500 leading-snug">Global ready: EN, AR, ES, PL, KU.</p>
-				</div>
-
-				<div class="feature-card p-5 rounded-xl">
-					<img src="/assets/svg/secure.svg" width="100%" />
-					<h3 class="text-sm font-bold text-white mb-1">Privacy</h3>
-					<p class="text-[11px] text-slate-500 leading-snug">Your data lives on your own servers.</p>
-				</div>
-
-				<div class="feature-card p-5 rounded-xl">
-					<img src="/assets/svg/backups.svg" width="100%" />
-					<h3 class="text-sm font-bold text-white mb-1">Backups</h3>
-					<p class="text-[11px] text-slate-500 leading-snug">Automated daily redundancy cycles.</p>
-				</div>
-
-			</div>
-		</div>
-	</section>
-
-	<section id="download" class="py-20">
-		<div class="container mx-auto px-6">
-			<div class="glass-panel rounded-3xl p-8 md:p-12">
-				<div class="grid lg:grid-cols-2 gap-12 items-center">
-					<div>
-						<h2 class="text-4xl font-extrabold mb-6">Start Today.</h2>
-						<p class="text-slate-400 mb-8">Create your server and download the application to get started
-						</p>
-
-						<div class="space-y-3">
-							<span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Select
-								Platform to download</span>
-							<div id="download-links" class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-								<a href="https://get.microsoft.com/installer/download/9n2j1h8dz6mt" target="_blank" class="store-badge" data-platform="windows">
-									<img height="25" src="/assets/images/platform-windows.svg" alt="windows">
-									<div class="text-left">
-										<div class="badge-text-top">Download for</div>
-										<div class="badge-text-bottom">Windows 10/11</div>
-									</div>
-								</a>
-								<a href="https://apps.microsoft.com/detail/9n2j1h8dz6mt" target="_blank" class="store-badge" data-platform="ms_store">
-									<img height="25" src="/assets/images/platform-ms_store.svg" alt="ms_store">
-									<div class="text-left">
-										<div class="badge-text-top">Download from the</div>
-										<div class="badge-text-bottom">Microsoft Store</div>
-									</div>
-								</a>
-								<a href="https://apps.apple.com/us/app/apexo-app/id6767690393" target="_blank" class="store-badge" data-platform="ios">
-									<img height="25" src="/assets/images/platform-ios.svg" alt="ios">
-									<div class="text-left">
-										<div class="badge-text-top">Download on the</div>
-										<div class="badge-text-bottom">App Store</div>
-									</div>
-								</a>
-								<a href="https://play.google.com/store/apps/details?id=app.apexo.mobile" target="_blank" class="store-badge" data-platform="android">
-									<img height="25" src="/assets/images/platform-android.svg" alt="android">
-									<div class="text-left">
-										<div class="badge-text-top">Get it on</div>
-										<div class="badge-text-bottom">Google Play Store</div>
-									</div>
-								</a>
-								<a href="https://web.apexo.app" target="_blank" class="store-badge" data-platform="web">
-									<img height="25" src="/assets/images/platform-web.svg" alt="web">
-									<div class="text-left">
-										<div class="badge-text-top">Use directly as a</div>
-										<div class="badge-text-bottom">Web application</div>
-									</div>
-								</a>
-							</div>
-						</div>
-					</div>
-					<div class="bg-white/5 border border-white/10 rounded-2xl p-6">
-						<div class="flex items-center gap-4 mb-4">
-							<div
-								class="w-10 h-10 rounded-full bg-amber-500 flex items-center justify-center text-black font-bold text-sm">
-								!</div>
-							<h4 class="font-bold">Create your server</h4>
-						</div>
-						<p class="text-sm text-slate-400 mb-6">The best way to ensure 100% data ownership. Create your
-							own server in minutes, use the button below and get $200 credit for free.</p>
-						<a href="https://docs.apexo.app/#section-1"
-							target="_blank"
-							class="block text-center bg-white text-black font-bold py-3 rounded-xl hover:bg-amber-500 transition">Create
-							My Server</a>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<footer class="bg-[#010409] border-t border-white/5 pt-16 pb-8">
-		<div class="container mx-auto px-6">
-			<div class="grid grid-cols-2 md:grid-cols-4 gap-12 mb-16">
-				<div class="col-span-2 md:col-span-1">
-					<img src="/assets/images/logo_white_2x.png" alt="Apexo Logo" class="h-6 mb-6 opacity-80">
-					<p class="text-xs text-slate-500 leading-relaxed mb-4">
-						Apexo is a modern dental practice management solution. Built for speed, security, and the dental
-						professional's peace of mind.
-					</p>
-					<p class="text-[10px] text-slate-600 font-mono">Licensed under GNU GPLv3</p>
-				</div>
-
-				<div>
-					<h5 class="text-white text-xs font-bold uppercase tracking-widest mb-6">Legal & Support</h5>
-					<ul class="text-xs text-slate-500 space-y-3">
-						<li><a href="/privacy.txt" class="hover:text-amber-500 transition">Privacy Policy</a></li>
-						<li><a href="/terms.txt" class="hover:text-amber-500 transition">Terms & Conditions</a></li>
-						<li><a href="/GDPR.txt" class="hover:text-amber-500 transition">GDPR Notice</a></li>
-						<li><a href="/disclaimer.txt" class="hover:text-amber-500 transition">Disclaimer</a></li>
-						<li><a href="https://github.com/elselawi/apexo/issues"
-								class="hover:text-amber-500 transition">Support Center</a></li>
-					</ul>
-				</div>
-				<div>
-					<h5 class="text-white text-xs font-bold uppercase tracking-widest mb-6">Developer</h5>
-					<ul class="text-xs text-slate-500 space-y-3">
-						<li><a href="https://blog.apexo.app/" class="hover:text-amber-500 transition">Blog</a></li>
-						<li><a href="https://github.com/elselawi" class="hover:text-amber-500 transition">Github</a>
-						</li>
-						<li><a href="https://www.reddit.com/user/elselawi/"
-								class="hover:text-amber-500 transition">Reddit</a></li>
-					</ul>
-				</div>
-				<div>
-					<h5 class="text-white text-xs font-bold uppercase tracking-widest mb-6">Other Projects</h5>
-					<ul class="text-xs text-slate-500 space-y-3">
-						<li><a href="https://shade.apexo.app/" class="hover:text-amber-500 transition font-medium">Shade
-								Master</a></li>
-						<li><a href="https://implantsdb.com/"
-								class="hover:text-amber-500 transition font-medium">Implants Database</a></li>
-						<li>
-							<a class="hover:text-amber-500 transition font-medium"
-								href="https://cephalometric.apexo.app/">Cephalometric Analysis</a>
-						</li>
-					</ul>
+			<div class="stage__top">
+				<h1 class="tagline">
+					<span class="tagline__dot"></span>
+					<span data-i18n="tagline">Open-source dental practice management</span>
+				</h1>
+				<div class="readout" aria-hidden="true">
+					<span class="readout__count" dir="ltr">
+						<span class="readout__num" id="readoutNum">01</span><span class="readout__sep"> / </span><span
+							class="readout__total" id="readoutTotal">08</span>
+					</span>
+					<span class="readout__name" id="readoutName">Calendar</span>
 				</div>
 			</div>
 
-			<div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
-				<p class="text-[10px] text-slate-600 font-bold tracking-[0.2em] uppercase">Made with ❤️ by Dr. Ali
-					Saleem</p>
-				<div class="flex gap-4 opacity-50">
-					<a href="https://github.com/elselawi/apexo">
-						<svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-							<path
-								d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.102.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.627-5.373-12-12-12z" />
+			<div class="ghostIndex" aria-hidden="true"><span id="ghostIndex">01</span></div>
+
+			<div class="railwrap" id="railwrap">
+				<div class="rail" id="rail"></div>
+			</div>
+
+			<div class="copies" id="copies"></div>
+
+			<div class="hint" id="hint" aria-hidden="true">
+				<span class="hint__text" data-i18n="scroll">Scroll to explore</span>
+				<span class="hint__keys">
+					<svg viewBox="0 0 14 12"><path d="M6 1 2 6l4 5M2 6h10" /></svg>
+					<svg viewBox="0 0 14 12"><path d="M8 1l4 5-4 5M12 6H2" /></svg>
+				</span>
+			</div>
+
+			<nav class="legal" aria-label="Legal">
+				<a href="privacy.txt" data-i18n="privacy">Privacy</a>
+				<span>·</span>
+				<a href="terms.txt" data-i18n="terms">Terms</a>
+				<span>·</span>
+				<a href="GDPR.txt" data-i18n="gdpr">GDPR</a>
+				<span>·</span>
+				<a href="disclaimer.txt" data-i18n="disclaimer">Disclaimer</a>
+				<span>·</span>
+				<a href="https://github.com/elselawi/apexo/issues" data-i18n="support">Support</a>
+			</nav>
+
+			<p class="sr-only" aria-live="polite" id="live"></p>
+		</main>
+
+		<footer class="dock">
+			<div class="dock__left">
+				<div class="dl" id="dl">
+					<a class="dl__main" id="dlMain" href="https://web.apexo.app" target="_blank" rel="noopener">
+						<span class="dl__icon"><img id="dlIcon" src="assets/images/platform-web.svg" alt="" width="24"
+								height="24"></span>
+						<span class="dl__copy">
+							<span class="dl__kicker" id="dlKicker">Download for</span>
+							<span class="dl__name" id="dlName">Windows</span>
+						</span>
+						<svg class="dl__arrow" viewBox="0 0 16 16" aria-hidden="true">
+							<path d="M3 8h10M9 4l4 4-4 4" />
 						</svg>
 					</a>
+					<button class="dl__more" id="dlMore" type="button" aria-expanded="false" aria-controls="dlPop"
+						aria-label="More platforms">
+						<svg class="i-chev" viewBox="0 0 12 12" aria-hidden="true">
+							<path d="M2.5 4.5 6 8l3.5-3.5" />
+						</svg>
+					</button>
+					<div class="dl__pop" id="dlPop" hidden>
+						<div class="dl__pophead">
+							<span data-i18n="allPlatforms">All platforms</span>
+							<span class="mono" id="dlVersion">v0.17.1</span>
+						</div>
+						<ul class="dl__list" id="dlList"></ul>
+						<p class="dl__popnote" data-i18n="free">Free &amp; open source</p>
+					</div>
+				</div>
+				<ul class="alt" id="alt" aria-label="Other platforms"></ul>
+			</div>
+
+			<div class="dock__right">
+				<a class="selfhost" id="selfhost" href="https://docs.apexo.app/#section-1" target="_blank" rel="noopener">
+					<span class="selfhost__icon" aria-hidden="true">
+						<svg viewBox="0 0 18 18">
+							<path d="M9 3.5v11M3.5 9h11" />
+						</svg>
+					</span>
+					<span class="selfhost__copy">
+						<span class="selfhost__title" data-i18n="selfhost">Create your own server</span>
+						<span class="selfhost__sub" data-i18n="selfhostSub">Self-host in minutes</span>
+					</span>
+				</a>
+			</div>
+
+			<nav class="timeline" id="timeline" aria-label="Features">
+				<span class="timeline__name" id="archName">Calendar</span>
+				<span class="timeline__track" id="archTrack">
+					<span class="timeline__line" aria-hidden="true"></span>
+					<span class="timeline__fill" id="archFill" aria-hidden="true"></span>
+					<span class="timeline__head" id="archHead" aria-hidden="true"></span>
+					<span class="timeline__ticks" id="archNodes"></span>
+				</span>
+				<span class="timeline__count" id="archCount" dir="ltr">01 / 08</span>
+			</nav>
+		</footer>
+	</div>
+
+	<div class="menu" id="menu" role="dialog" aria-modal="true" aria-labelledby="menuKicker" hidden>
+		<div class="menu__bg" data-close-menu></div>
+		<div class="menu__inner">
+			<h2 class="sr-only" id="menuKicker" data-i18n="menu">Menu</h2>
+			<div class="menu__head">
+				<span class="menu__brand"><img src="assets/images/logo_white.png" alt="Apexo" width="625"
+						height="109"></span>
+				<button class="menu__close" id="menuClose" type="button" aria-label="Close">
+					<svg viewBox="0 0 20 20" aria-hidden="true">
+						<path d="M5 5l10 10M15 5L5 15" />
+					</svg>
+				</button>
+			</div>
+			<p class="menu__tagline" data-i18n="tagline">Open-source dental practice management</p>
+
+			<nav class="menu__nav" id="menuNav" aria-label="Menu">
+				<a class="menu__link" href="https://docs.apexo.app" style="--i:0">
+					<span class="menu__idx">01</span>
+					<span class="menu__label" data-i18n="navDocs">Docs</span>
+					<svg class="menu__arrow" viewBox="0 0 20 20" aria-hidden="true">
+						<path d="M6 14 14 6M7 6h7v7" />
+					</svg>
+				</a>
+				<a class="menu__link" href="https://demo.apexo.app" style="--i:1">
+					<span class="menu__idx">02</span>
+					<span class="menu__label" data-i18n="navDemo">Demo</span>
+					<svg class="menu__arrow" viewBox="0 0 20 20" aria-hidden="true">
+						<path d="M6 14 14 6M7 6h7v7" />
+					</svg>
+				</a>
+				<a class="menu__link" href="https://apexo.app/changelog" style="--i:2">
+					<span class="menu__idx">03</span>
+					<span class="menu__label" data-i18n="navChangelog">Changelog</span>
+					<svg class="menu__arrow" viewBox="0 0 20 20" aria-hidden="true">
+						<path d="M6 14 14 6M7 6h7v7" />
+					</svg>
+				</a>
+				<a class="menu__link" href="https://github.com/elselawi/apexo" style="--i:3">
+					<span class="menu__idx">04</span>
+					<span class="menu__label" data-i18n="source">Source code</span>
+					<svg class="menu__arrow" viewBox="0 0 20 20" aria-hidden="true">
+						<path d="M6 14 14 6M7 6h7v7" />
+					</svg>
+				</a>
+				<button class="menu__link menu__cta" id="menuDownload" type="button" style="--i:4">
+					<span class="menu__idx">05</span>
+					<span class="menu__label" data-i18n="download">Download</span>
+					<svg class="menu__arrow" viewBox="0 0 20 20" aria-hidden="true">
+						<path d="M10 3v10M6 9l4 4 4-4M4 16h12" />
+					</svg>
+				</button>
+			</nav>
+
+			<div class="menu__foot">
+				<div class="menu__legal">
+					<a href="privacy.txt" data-i18n="privacy">Privacy</a>
+					<a href="terms.txt" data-i18n="terms">Terms</a>
+					<a href="GDPR.txt" data-i18n="gdpr">GDPR</a>
+					<a href="disclaimer.txt" data-i18n="disclaimer">Disclaimer</a>
+					<a href="https://github.com/elselawi/apexo/issues" data-i18n="support">Support</a>
+				</div>
+				<div class="menu__meta">
+					<span data-i18n="menuNote">Free forever. Licensed under GNU GPLv3.</span>
+					<span class="menu__made"><span data-i18n="madeBy">Made with care by Dr. Ali Saleem</span></span>
 				</div>
 			</div>
 		</div>
-	</footer>
+	</div>
 
-	<script>
-		function detectPlatform() {
-			const ua = navigator.userAgent;
-			const platform = navigator.platform;
-
-			if (/Android/.test(ua)) return 'android';
-			if (/iPad|iPhone|iPod/.test(ua)) return 'ios';
-			if (platform.startsWith('Win')) return 'ms_store';
-			if (platform.startsWith('Mac')) return 'macos';
-			if (platform.startsWith('Linux')) return 'web';
-			return 'web';
-		}
-
-		// Highlight and reorder buttons for the detected platform
-		const currentPlatform = detectPlatform();
-		const container = document.getElementById("download-links");
-
-		function reorderForPlatform() {
-			const btn = container.querySelector(`[data-platform="${currentPlatform}"]`);
-			if (btn) {
-				btn.classList.add('current-platform');
-				container.prepend(btn);
-			}
-		}
-
-		reorderForPlatform();
-
-		const PLATFORM_LABELS = {
-			"android": { first: "Get it on", second: "Google Play Store" },
-			"ios": { first: "Download on the", second: "App Store" },
-			"ms_store": { first: "Download from the", second: "Microsoft Store" },
-			"windows": { first: "Download for", second: "Windows 10/11" },
-			"macos": { first: "Download for", second: "MacOS" },
-			"web": { first: "Use directly as a", second: "Web application" }
-		};
-
-		// Fetch live metadata and update hrefs on success (static HTML is the fallback)
-		async function getDist() {
-			try {
-				const response = await fetch("https://download.apexo.app/metadata.json");
-				const data = await response.json();
-				const downloads = data.downloads;
-
-				const existing = new Map();
-				container.querySelectorAll('.store-badge').forEach(btn => existing.set(btn.dataset.platform, btn));
-
-				Object.keys(downloads).forEach(platform => {
-					if (existing.has(platform)) {
-						existing.get(platform).href = downloads[platform];
-					} else {
-						const labels = PLATFORM_LABELS[platform] || { first: "Download", second: platform };
-						const link = document.createElement('a');
-						link.href = downloads[platform];
-						link.target = '_blank';
-						link.className = 'store-badge';
-						link.dataset.platform = platform;
-						link.innerHTML = `
-							<img height="25" src="/assets/images/platform-${platform}.svg" alt="${platform}">
-							<div class="text-left">
-								<div class="badge-text-top">${labels.first}</div>
-								<div class="badge-text-bottom">${labels.second}</div>
-							</div>
-						`;
-						container.appendChild(link);
-					}
-				});
-
-				reorderForPlatform();
-
-				const versionBadge = document.getElementById("latest-version");
-				if (versionBadge) versionBadge.innerText = `v${data.latest_version}`;
-			} catch (error) {
-				console.error("Error loading release metadata:", error);
-				// Static HTML store links remain — no action needed.
-			}
-		}
-
-		getDist();
-	</script>
-
-	<script>
-		// Mobile menu toggle
-		document.getElementById('mobile-menu-button').addEventListener('click', function() {
-			const menu = document.getElementById('mobile-menu');
-			menu.classList.toggle('hidden');
-		});
-
-		// Close mobile menu when clicking outside or on a link
-		document.addEventListener('click', function(event) {
-			const menu = document.getElementById('mobile-menu');
-			const button = document.getElementById('mobile-menu-button');
-			if (!menu.contains(event.target) && !button.contains(event.target)) {
-				menu.classList.add('hidden');
-			}
-		});
-
-		// Close menu when a link is clicked
-		document.querySelectorAll('#mobile-menu a').forEach(link => {
-			link.addEventListener('click', function() {
-				document.getElementById('mobile-menu').classList.add('hidden');
-			});
-		});
-	</script>
+	<script src="assets/js/i18n.js"></script>
+	<script src="assets/js/app.js"></script>
 </body>
 
 </html>
