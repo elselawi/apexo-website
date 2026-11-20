@@ -3,68 +3,42 @@
 
 	const { LANGS, I18N } = window.APEXO;
 	const DESKTOP_QUERY = "(min-width: 900px) and (orientation: landscape), (max-height: 560px) and (orientation: landscape)";
+	/* screenshots are cropped to these ratios in assets/screens — keep in sync with site.css */
+	const RATIO_DESKTOP = 2753 / 2064;
+	const RATIO_MOBILE = 1243 / 2209;
 	const STORE_KEY = "apexo.lang";
 	const RELEASE_URL = "https://download.apexo.app/metadata.json";
 	const RM = window.matchMedia("(prefers-reduced-motion: reduce)");
 
+	const SHOT = {
+		calendar: "01-calendar",
+		patients: "02-patients",
+		charting: "03-charting",
+		voice: "04-voice",
+		notes: "05-notes",
+		insights: "06-insights",
+		expenses: "07-expenses",
+		team: "08-team",
+		server: "09-server"
+	};
+
 	const FEATURES = [
-		{
-			id: "calendar",
-			slug: "calendar",
-			tint: "#5E93FF",
-			desktop: "assets/screens/desktop/01-calendar.png",
-			mobile: "assets/screens/mobile/01-calendar.png"
-		},
-		{
-			id: "patients",
-			slug: "patients",
-			tint: "#2BA8FF",
-			desktop: "assets/screens/desktop/02-patients.png",
-			mobile: "assets/screens/mobile/02-patients.png"
-		},
-		{
-			id: "charting",
-			slug: "charting",
-			tint: "#4A7BFF",
-			desktop: "assets/screens/desktop/03-charting.png",
-			mobile: "assets/screens/mobile/03-charting.png"
-		},
-		{
-			id: "billing",
-			slug: "billing",
-			tint: "#1E6BFF",
-			desktop: "assets/screens/desktop/04-billing.png",
-			mobile: "assets/screens/mobile/04-billing.png"
-		},
-		{
-			id: "insights",
-			slug: "insights",
-			tint: "#7FA8FF",
-			desktop: "assets/screens/desktop/05-insights.png",
-			mobile: "assets/screens/mobile/05-insights.png"
-		},
-		{
-			id: "offline",
-			slug: "offline",
-			tint: "#2FC2E8",
-			desktop: "assets/screens/desktop/06-offline.png",
-			mobile: "assets/screens/mobile/06-offline.png"
-		},
-		{
-			id: "sync",
-			slug: "sync",
-			tint: "#3E7DFF",
-			desktop: "assets/screens/desktop/07-sync.png",
-			mobile: "assets/screens/mobile/07-sync.png"
-		},
-		{
-			id: "ownership",
-			slug: "ownership",
-			tint: "#0B5CD5",
-			desktop: "assets/screens/desktop/08-ownership.png",
-			mobile: "assets/screens/mobile/08-ownership.png"
-		}
-	];
+		{ id: "calendar", tint: "#5E93FF" },
+		{ id: "patients", tint: "#2BA8FF" },
+		{ id: "charting", tint: "#4A7BFF" },
+		{ id: "voice", tint: "#8B7CFF" },
+		{ id: "notes", tint: "#35C3E8" },
+		{ id: "insights", tint: "#1E6BFF" },
+		{ id: "expenses", tint: "#2E9BFF" },
+		{ id: "team", tint: "#0B5CD5" },
+		{ id: "server", tint: "#0A47C4" }
+	].map((f) => ({
+		id: f.id,
+		slug: f.id,
+		tint: f.tint,
+		desktop: "assets/screens/desktop/" + SHOT[f.id] + ".webp",
+		mobile: "assets/screens/mobile/" + SHOT[f.id] + ".webp"
+	}));
 
 	const PLATFORMS = [
 		{
@@ -607,7 +581,7 @@
 			const gap = clamp(rect.width * 0.075, 56, 120);
 			const chrome = short ? 14 : 42;
 			const heightFactor = short ? 0.97 : 0.95;
-			const fromHeight = (rect.height * heightFactor - chrome) * (16 / 10) + 12;
+			const fromHeight = (rect.height * heightFactor - chrome) * RATIO_DESKTOP + 12;
 			const byWidth = rect.width * 0.68;
 			const bySpace = rect.width - gutterPx * 2 - copyW - gap;
 			state.copyW = copyW;
@@ -618,10 +592,15 @@
 			dom.stage.style.setProperty("--shift-y", "0px");
 		} else {
 			const topStrip = 46;
-			const copyEst = rect.height < 620 ? 98 : 154;
+			const base = rect.height < 620 ? 98 : 154;
+			let tallest = 0;
+			for (let i = 0; i < copies.length; i += 1) {
+				tallest = Math.max(tallest, copies[i].offsetHeight);
+			}
+			const copyEst = Math.max(base, tallest + 20);
 			const avail = Math.max(150, rect.height - topStrip - copyEst);
-			const fromHeight = (avail - 14) * (430 / 932) + 14;
-			const fromWidth = rect.width * 0.82;
+			const fromHeight = (avail - 14) * RATIO_MOBILE + 14;
+			const fromWidth = rect.width * 0.86;
 			state.copyW = 0;
 			state.width = Math.max(140, Math.min(fromHeight, fromWidth));
 			state.step = state.width * 0.88;

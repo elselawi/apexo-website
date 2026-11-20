@@ -19,22 +19,28 @@ Brand accent: `#004DFD` (`--accent` in the stylesheet).
 | [`assets/css/site.css`](assets/css/site.css) | Design system, layout, motion, RTL and responsive rules |
 | [`assets/js/i18n.js`](assets/js/i18n.js) | Language table and all copy (10 languages) |
 | [`assets/js/app.js`](assets/js/app.js) | Carousel, gestures, language switching, platform detection |
-| [`assets/screens/desktop/`](assets/screens/desktop) | Horizontal (PC) screenshots |
-| [`assets/screens/mobile/`](assets/screens/mobile) | Vertical (phone) screenshots |
+| [`assets/screens/desktop/`](assets/screens/desktop) | Landscape (PC) screenshots |
+| [`assets/screens/mobile/`](assets/screens/mobile) | Portrait (phone) screenshots |
 
 There is no build step. Open the page over any static file server.
 
-## Replacing the screenshots
+## The screenshots
 
-The images currently in `assets/screens/` are generated placeholders. Replace them with real
-app screenshots using the same file names:
+`assets/screens/` holds the nine app screens in two framings. Both sets are WebP, cropped to the
+exact ratios the device frames use, so nothing is cropped by `object-fit`:
 
-- Desktop set — 1600 × 1000 (16:10): `01-calendar.png` … `08-ownership.png`
-- Mobile set — 430 × 932 (portrait): `01-calendar.png` … `08-ownership.png`
+| Set | Ratio | Pixel size | Used by |
+| --- | --- | --- | --- |
+| `desktop/NN-slug.webp` | 2753 : 2064 (4:3) | 1760 × 1320 | Landscape screens 900 px and wider — window frame |
+| `mobile/NN-slug.webp` | 1243 : 2209 (9:16) | 720 × 1279 | Portrait or narrow screens — phone frame |
 
-The browser picks the set automatically: portrait or narrow screens get the mobile images in a
-phone frame, landscape screens 900 px and wider get the desktop images in a window frame. Both
-frames are defined in `site.css`.
+The `<picture>` in `buildSlides()` switches sets with the same media query that `measure()` uses to
+size the frame, and both `aspect-ratio` values live in `site.css` next to `RATIO_DESKTOP` /
+`RATIO_MOBILE` in `app.js`.
+
+To swap an image, keep the file name (or update both the path in `FEATURES` and the ratio in the
+two places above) and re-export at the same ratio. Screenshots straight from the app are fine: the
+device frame draws the bezel, the notch and the window chrome.
 ## Editing features
 
 A feature lives in two places:
@@ -42,8 +48,9 @@ A feature lives in two places:
 1. `FEATURES` in `assets/js/app.js` for the id, tint colour and the two image paths.
 2. `features.<id>` in each language inside `assets/js/i18n.js` for the name, kicker, title and body.
 
-The order in `FEATURES` is the order of the carousel. Every feature is a deep link:
-`https://apexo.app/#patients`.
+The order in `FEATURES` is the order of the carousel. Every feature is a deep link — the nine
+slides are `#calendar`, `#patients`, `#charting`, `#voice`, `#notes`, `#insights`, `#expenses`,
+`#team` and `#server`.
 
 ## Languages
 

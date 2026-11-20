@@ -61,51 +61,57 @@ window.APEXO.I18N = {
 		features: {
 			calendar: {
 				name: "Calendar",
-				kicker: "Schedule",
-				title: "Every chair. Every minute.",
-				body: "Drag appointments, spot the gaps and keep the whole clinic in rhythm."
+				kicker: "The day sheet",
+				title: "The day, already in order.",
+				body: "Colour-coded appointment blocks, a filter per doctor, and the follow-ups still owed — one day sheet, zero guesswork."
 			},
 			patients: {
 				name: "Patients",
 				kicker: "Records",
-				title: "One tap. The whole story.",
-				body: "Charting, notes, x-rays and history in a single patient timeline."
+				title: "Ten thousand charts. One glance.",
+				body: "Age, phone, visits, balance and flags in a single row — sort by anything, share a QR code, add a patient in seconds."
 			},
 			charting: {
 				name: "Charting",
 				kicker: "Clinical",
-				title: "Teeth, mapped.",
-				body: "A complete odontogram with conditions, procedures and treatment plans, tooth by tooth."
+				title: "A chart that remembers everything.",
+				body: "Permanent and primary teeth, tooth by tooth, with every exam plotted on a timeline across the top."
 			},
-			billing: {
-				name: "Payments",
-				kicker: "Billing",
-				title: "Invoices that settle themselves.",
-				body: "Split payments, instalments, discounts and receipts, in whatever currency you work in."
+			voice: {
+				name: "Voice charting",
+				kicker: "Hands-free",
+				title: "Say it. It is charted.",
+				body: "Dictate tooth numbers and conditions while you work. The chart fills itself; your gloves stay on."
+			},
+			notes: {
+				name: "Notes",
+				kicker: "Team board",
+				title: "The clinic's to-do list, finally visible.",
+				body: "To do, in progress, waiting, done — recurring tasks and overdue flags move with the team, not against it."
 			},
 			insights: {
 				name: "Insights",
 				kicker: "Numbers",
-				title: "See the practice breathe.",
-				body: "Revenue, no-shows and chair time, measured the moment they happen."
+				title: "Watch the practice breathe.",
+				body: "Appointment activity, payments against expenses, missed visits and cumulative cash flow — by doctor, by range."
 			},
-			offline: {
-				name: "Offline",
-				kicker: "Local first",
-				title: "The internet is optional.",
-				body: "Everything keeps working on the local network. No connection, no lost notes."
+			expenses: {
+				name: "Expenses",
+				kicker: "Suppliers",
+				title: "Every receipt, filed the same day.",
+				body: "Supplier orders with due and paid totals, item lists and a photo of the invoice, in one ledger."
 			},
-			sync: {
-				name: "Sync",
-				kicker: "Devices",
-				title: "Every device. Same truth.",
-				body: "Phones, tablets and desktops fall into step the moment they meet."
+			team: {
+				name: "Team",
+				kicker: "Access",
+				title: "Everyone sees exactly their part.",
+				body: "Per-user permissions: hide revenue from one account, give another patients only. Set once, respected everywhere."
 			},
-			ownership: {
-				name: "Ownership",
-				kicker: "Your server",
-				title: "Your data. Your server.",
-				body: "Self-host in minutes, with encrypted backups and nobody else's cloud."
+			server: {
+				name: "Your server",
+				kicker: "Ownership",
+				title: "Point it at your own server.",
+				body: "Type a URL and log in. Your clinic's data stays on hardware you control — no subscription, no lock-in."
 			}
 		}
 	},
@@ -154,51 +160,57 @@ window.APEXO.I18N = {
 		features: {
 			calendar: {
 				name: "التقويم",
-				kicker: "الجدولة",
-				title: "كل كرسي. كل دقيقة.",
-				body: "اسحب المواعيد وأفلتها، واكتشف الفراغات، وأبقِ العيادة كلها على الإيقاع."
+				kicker: "جدول اليوم",
+				title: "يومك مرتّب قبل أن يبدأ.",
+				body: "مواعيد ملوّنة، وتصفية لكل طبيب، والمراجعات المستحقة — في جدول يوم واحد، بلا تخمين."
 			},
 			patients: {
 				name: "المرضى",
 				kicker: "السجلات",
-				title: "لمسة واحدة. القصة كاملة.",
-				body: "المخطط السني والملاحظات والأشعة والتاريخ في خط زمني واحد للمريض."
+				title: "آلاف الملفات في نظرة واحدة.",
+				body: "العمر والهاتف والزيارات والرصيد والملاحظات في صف واحد — رتّب كما تشاء، وشارك رمز QR، وأضف مريضًا في ثوانٍ."
 			},
 			charting: {
-				name: "المخطط السني",
+				name: "مخطط الأسنان",
 				kicker: "سريري",
-				title: "الأسنان، مرسومة.",
-				body: "مخطط سني كامل بالحالات والإجراءات وخطط العلاج، لكل سن على حدة."
+				title: "مخطط يتذكّر كل شيء.",
+				body: "الأسنان الدائمة واللبنية، سنًّا سنًّا، وكل فحص مرسوم على خط زمني في الأعلى."
 			},
-			billing: {
-				name: "المدفوعات",
-				kicker: "الفواتير",
-				title: "فواتير تُسوّى بنفسها.",
-				body: "دفعات مقسّمة وأقساط وخصومات وإيصالات، بأي عملة تعمل بها."
+			voice: {
+				name: "التدوين الصوتي",
+				kicker: "بلا استخدام اليدين",
+				title: "قلها… فتُدوَّن.",
+				body: "انطق أرقام الأسنان والحالات أثناء عملك، فيمتلئ المخطط تلقائيًا وتبقى قفازاتك في مكانها."
+			},
+			notes: {
+				name: "الملاحظات",
+				kicker: "لوحة الفريق",
+				title: "قائمة مهام العيادة، أخيرًا واضحة.",
+				body: "للإنجاز، قيد العمل، بانتظار، منجز — المهام المتكررة والمتأخرة تتحرك مع الفريق لا ضده."
 			},
 			insights: {
 				name: "الإحصاءات",
 				kicker: "الأرقام",
-				title: "شاهد العيادة تتنفس.",
-				body: "الإيرادات والغياب ووقت الكرسي، تُقاس لحظة بلحظة."
+				title: "شاهد عيادتك تتنفّس.",
+				body: "حركة المواعيد، والمدفوعات مقابل المصاريف، والزيارات الفائتة، والتدفق النقدي التراكمي — بحسب الطبيب والفترة."
 			},
-			offline: {
-				name: "دون اتصال",
-				kicker: "محلي أولًا",
-				title: "الإنترنت اختياري.",
-				body: "كل شيء يعمل على الشبكة المحلية. لا اتصال، ولا فقدان لأي ملاحظة."
+			expenses: {
+				name: "المصاريف",
+				kicker: "المورّدون",
+				title: "كل فاتورة تُؤرشف في يومها.",
+				body: "طلبات المورّدين بإجمالي المستحق والمدفوع، وقوائم الأصناف، وصورة الفاتورة — في دفتر واحد."
 			},
-			sync: {
-				name: "المزامنة",
-				kicker: "الأجهزة",
-				title: "كل جهاز. الحقيقة نفسها.",
-				body: "الهواتف والأجهزة اللوحية والحواسيب تبقى متزامنة لحظة التقائها."
+			team: {
+				name: "الفريق",
+				kicker: "الصلاحيات",
+				title: "كلٌّ يرى ما يخصّه وحده.",
+				body: "صلاحيات لكل مستخدم: أخفِ الإيرادات عن حساب، وامنح آخر المرضى فقط. تُضبط مرة وتُحترم دائمًا."
 			},
-			ownership: {
-				name: "الملكية",
-				kicker: "خادمك",
-				title: "بياناتك. خادمك.",
-				body: "استضف بنفسك خلال دقائق، بنسخ احتياطية مشفّرة، وبلا سحابة أحد آخر."
+			server: {
+				name: "خادمك",
+				kicker: "ملكية البيانات",
+				title: "وجّهه إلى خادمك أنت.",
+				body: "اكتب عنوان الخادم وسجّل الدخول. تبقى بيانات عيادتك على عتاد تملكه — بلا اشتراك وبلا قيود."
 			}
 		}
 	},
@@ -246,52 +258,58 @@ window.APEXO.I18N = {
 		},
 		features: {
 			calendar: {
-				name: "Calendario",
-				kicker: "Agenda",
-				title: "Cada sillón. Cada minuto.",
-				body: "Arrastra citas, encuentra los huecos y mantén toda la clínica a ritmo."
+				name: "Agenda",
+				kicker: "El día",
+				title: "El día, ya en orden.",
+				body: "Bloques de cita con color, un filtro por doctor y los seguimientos pendientes: una sola hoja, cero conjeturas."
 			},
 			patients: {
 				name: "Pacientes",
-				kicker: "Historial",
-				title: "Un toque. Toda la historia.",
-				body: "Odontograma, notas, radiografías e historial en una sola línea de tiempo."
+				kicker: "Fichas",
+				title: "Diez mil fichas. Un vistazo.",
+				body: "Edad, teléfono, visitas, saldo y etiquetas en una fila: ordena por lo que quieras, comparte un QR y añade pacientes en segundos."
 			},
 			charting: {
 				name: "Odontograma",
-				kicker: "Clínica",
-				title: "Dientes, mapeados.",
-				body: "Un odontograma completo con hallazgos, tratamientos y planes de cuidado, diente a diente."
+				kicker: "Clínico",
+				title: "Una ficha que lo recuerda todo.",
+				body: "Dentición permanente y temporal, diente a diente, con cada revisión trazada en una línea de tiempo."
 			},
-			billing: {
-				name: "Pagos",
-				kicker: "Facturación",
-				title: "Facturas que se liquidan solas.",
-				body: "Pagos divididos, plazos, descuentos y recibos, en cualquier moneda."
+			voice: {
+				name: "Dictado",
+				kicker: "Manos libres",
+				title: "Dilo. Queda registrado.",
+				body: "Dicta números de diente y hallazgos mientras trabajas. El odontograma se rellena solo; los guantes se quedan puestos."
+			},
+			notes: {
+				name: "Notas",
+				kicker: "Tablero",
+				title: "La lista del equipo, por fin visible.",
+				body: "Por hacer, en curso, en espera, hecho: las tareas recurrentes y los avisos vencidos avanzan con el equipo."
 			},
 			insights: {
-				name: "Análisis",
+				name: "Métricas",
 				kicker: "Números",
-				title: "Mira respirar tu clínica.",
-				body: "Ingresos, ausencias y tiempo de sillón, medidos al instante."
+				title: "Mira respirar la clínica.",
+				body: "Actividad de citas, pagos frente a gastos, ausencias y flujo de caja acumulado, por doctor y por periodo."
 			},
-			offline: {
-				name: "Sin conexión",
-				kicker: "Local primero",
-				title: "Internet es opcional.",
-				body: "Todo sigue funcionando en la red local. Sin conexión no se pierde nada."
+			expenses: {
+				name: "Gastos",
+				kicker: "Proveedores",
+				title: "Cada recibo, archivado el mismo día.",
+				body: "Pedidos a proveedores con totales pendientes y pagados, listas de artículos y foto de la factura en un solo libro."
 			},
-			sync: {
-				name: "Sincronización",
-				kicker: "Dispositivos",
-				title: "Cada dispositivo. La misma verdad.",
-				body: "Móviles, tablets y ordenadores se ponen al día en cuanto se encuentran."
+			team: {
+				name: "Equipo",
+				kicker: "Accesos",
+				title: "Cada uno ve solo su parte.",
+				body: "Permisos por usuario: oculta ingresos a una cuenta, deja a otra solo pacientes. Se ajusta una vez y se respeta siempre."
 			},
-			ownership: {
-				name: "Propiedad",
-				kicker: "Tu servidor",
-				title: "Tus datos. Tu servidor.",
-				body: "Autoaloja en minutos, con copias cifradas y la nube de nadie más."
+			server: {
+				name: "Tu servidor",
+				kicker: "Propiedad",
+				title: "Apúntalo a tu propio servidor.",
+				body: "Escribe la URL y entra. Los datos de tu clínica se quedan en un equipo que controlas: sin suscripción ni ataduras."
 			}
 		}
 	},
@@ -340,51 +358,57 @@ window.APEXO.I18N = {
 		features: {
 			calendar: {
 				name: "Ημερολόγιο",
-				kicker: "Πρόγραμμα",
-				title: "Κάθε καρέκλα. Κάθε λεπτό.",
-				body: "Σύρετε ραντεβού, γεμίστε τα κενά και κρατήστε όλο το ιατρείο σε ρυθμό."
+				kicker: "Η μέρα",
+				title: "Η μέρα, ήδη σε τάξη.",
+				body: "Ραντεβού με χρώματα, φίλτρο ανά γιατρό και οι εκκρεμείς επανέλεγχοι: ένα φύλλο ημέρας, καμία εικασία."
 			},
 			patients: {
 				name: "Ασθενείς",
 				kicker: "Φάκελοι",
-				title: "Ένα άγγιγμα. Όλη η ιστορία.",
-				body: "Οδοντογράφημα, σημειώσεις, ακτινογραφίες και ιστορικό σε ένα χρονολόγιο."
+				title: "Δέκα χιλιάδες φάκελοι. Μια ματιά.",
+				body: "Ηλικία, τηλέφωνο, επισκέψεις, υπόλοιπο και ετικέτες σε μία σειρά: ταξινόμηση κατά πάντα, QR και νέος ασθενής σε δευτερόλεπτα."
 			},
 			charting: {
 				name: "Οδοντογράφημα",
 				kicker: "Κλινικά",
-				title: "Δόντια, χαρτογραφημένα.",
-				body: "Πλήρες οδοντογράφημα με ευρήματα, πράξεις και πλάνα θεραπείας, δόντι-δόντι."
+				title: "Ένα γράφημα που θυμάται τα πάντα.",
+				body: "Μόνιμη και νεογιλή οδοντοφυΐα, δόντι με δόντι, με κάθε εξέταση πάνω σε χρονογραμμή."
 			},
-			billing: {
-				name: "Πληρωμές",
-				kicker: "Τιμολόγηση",
-				title: "Τιμολόγια που τακτοποιούνται μόνα τους.",
-				body: "Μερικές πληρωμές, δόσεις, εκπτώσεις και αποδείξεις, σε κάθε νόμισμα."
+			voice: {
+				name: "Φωνητική καταχώριση",
+				kicker: "Χωρίς χέρια",
+				title: "Πες το. Καταγράφηκε.",
+				body: "Υπαγόρευσε νούμερα δοντιών και καταστάσεις ενώ εργάζεσαι. Το γράφημα συμπληρώνεται μόνο του."
+			},
+			notes: {
+				name: "Σημειώσεις",
+				kicker: "Πίνακας ομάδας",
+				title: "Η λίστα της κλινικής, επιτέλους ορατή.",
+				body: "Προς εκτέλεση, σε εξέλιξη, σε αναμονή, έγινε: επαναλαμβανόμενες εργασίες και καθυστερήσεις κινούνται με την ομάδα."
 			},
 			insights: {
-				name: "Στατιστικά",
+				name: "Μετρήσεις",
 				kicker: "Αριθμοί",
-				title: "Δείτε το ιατρείο να αναπνέει.",
-				body: "Έσοδα, ακυρώσεις και χρόνος καρέκλας, μετρημένα τη στιγμή που συμβαίνουν."
+				title: "Δες την κλινική να αναπνέει.",
+				body: "Κίνηση ραντεβού, πληρωμές έναντι εξόδων, χαμένες επισκέψεις και σωρευτική ροή μετρητών, ανά γιατρό και περίοδο."
 			},
-			offline: {
-				name: "Εκτός σύνδεσης",
-				kicker: "Τοπικά πρώτα",
-				title: "Το internet είναι προαιρετικό.",
-				body: "Όλα δουλεύουν στο τοπικό δίκτυο. Χωρίς σύνδεση δεν χάνεται τίποτα."
+			expenses: {
+				name: "Έξοδα",
+				kicker: "Προμηθευτές",
+				title: "Κάθε απόδειξη, αρχειοθετημένη αυθημερόν.",
+				body: "Παραγγελίες προμηθευτών με οφειλές και πληρωμές, λίστες ειδών και φωτογραφία τιμολογίου σε ένα καθολικό."
 			},
-			sync: {
-				name: "Συγχρονισμός",
-				kicker: "Συσκευές",
-				title: "Κάθε συσκευή. Η ίδια αλήθεια.",
-				body: "Τηλέφωνα, tablet και υπολογιστές συγχρονίζονται μόλις βρεθούν."
+			team: {
+				name: "Ομάδα",
+				kicker: "Πρόσβαση",
+				title: "Ο καθένας βλέπει μόνο το κομμάτι του.",
+				body: "Δικαιώματα ανά χρήστη: κρύψε τα έσοδα από έναν λογαριασμό, δώσε σε άλλον μόνο ασθενείς. Ρυθμίζεται μία φορά."
 			},
-			ownership: {
-				name: "Ιδιοκτησία",
-				kicker: "Ο διακομιστής σας",
-				title: "Τα δεδομένα σας. Ο διακομιστής σας.",
-				body: "Αυτοφιλοξενία σε λεπτά, με κρυπτογραφημένα αντίγραφα και το cloud κανενός άλλου."
+			server: {
+				name: "Ο διακομιστής σου",
+				kicker: "Ιδιοκτησία",
+				title: "Στρέψε το στον δικό σου διακομιστή.",
+				body: "Πληκτρολόγησε URL και συνδέσου. Τα δεδομένα της κλινικής μένουν σε υλικό που ελέγχεις: χωρίς συνδρομή."
 			}
 		}
 	},
@@ -433,51 +457,57 @@ window.APEXO.I18N = {
 		features: {
 			calendar: {
 				name: "ڕۆژژمێر",
-				kicker: "خشتەبەندی",
-				title: "هەر کورسییەک. هەر خولەکێک.",
-				body: "چاوپێکەوتنەکان ڕابکێشە، بۆشاییەکان پڕ بکەرەوە و هەموو کلینیک لە ڕیتم بهێڵە."
+				kicker: "ڕۆژی کار",
+				title: "ڕۆژەکە، پێشوەخت ڕێکخراوە.",
+				body: "چاوپێکەوتنی ڕەنگاوڕەنگ، پاڵاوتن بۆ هەر پزیشکێک و پەیوەندییە دواخراوەکان — لە یەک خشتەی ڕۆژدا، بەبێ گومان."
 			},
 			patients: {
 				name: "نەخۆشەکان",
 				kicker: "تۆمارەکان",
-				title: "یەک دەستلێدان. هەموو چیرۆکەکە.",
-				body: "نەخشەی ددان، تێبینی، تیشک و مێژوو لە یەک هێڵی کاتیدا."
+				title: "دە هەزار تۆمار. یەک نیگا.",
+				body: "تەمەن، تەلەفۆن، سەردانەکان، باڵانس و تاگەکان لە یەک ڕیزدا — بە هەر شتێک ڕیزبەندی بکە و لە چرکەدا نەخۆش زیاد بکە."
 			},
 			charting: {
 				name: "نەخشەی ددان",
 				kicker: "کلینیکی",
-				title: "ددانەکان، نەخشێنراو.",
-				body: "نەخشەیەکی تەواوی ددان بە دۆخ و کردار و پلانی چارەسەر، ددان بە ددان."
+				title: "نەخشەیەک کە هەموو شتێک دەبیرێت.",
+				body: "دانی هەمیشەیی و شیری، ددان بە ددان، و هەر پشکنینێک لەسەر هێڵی کات لە سەرەوە نیشان دراوە."
 			},
-			billing: {
-				name: "پارەدانەکان",
-				kicker: "پسوولە",
-				title: "پسوولە کە خۆیان چارەسەر دەبن.",
-				body: "پارەدانی دابەشکراو، قیست، داشکاندن و وەسڵ، بە هەر دراوێک."
+			voice: {
+				name: "تۆمارکردنی دەنگی",
+				kicker: "بێ دەست",
+				title: "بیڵێ. تۆمار کرا.",
+				body: "ژمارەی ددانەکان و حاڵەتەکان بە دەنگ بڵێ کاتێک کار دەکەیت؛ نەخشەکە خۆی پڕ دەبێتەوە و دەستکێشەکانت لە دەستت دەمێنن."
+			},
+			notes: {
+				name: "تێبینییەکان",
+				kicker: "بۆردی تیم",
+				title: "لیستی کارەکانی کلینیک، لە کۆتاییدا دیارە.",
+				body: "بۆ ئەنجامدان، لە کاردا، چاوەڕوان، ئەنجامدراو — کارە دووبارەبووەکان و ئاگادارکردنەوە دواکەوتووەکان لەگەڵ تیم دەجوڵێن."
 			},
 			insights: {
-				name: "شیکاری",
+				name: "ئامارەکان",
 				kicker: "ژمارەکان",
-				title: "بینینی هەناسەی کلینیک.",
-				body: "داهات، ئامادەنەبوون و کاتی کورسی، لە هەمان ساتەدا دەپێورێن."
+				title: "ببینە کلینیکەکە هەناسە دەدات.",
+				body: "جووڵەی چاوپێکەوتنەکان، پارەدان بەرامبەر خەرجی، سەردانی لەدەستچوو و ڕەوتی کاش — بەپێی پزیشک و ماوە."
 			},
-			offline: {
-				name: "بێ هێڵ",
-				kicker: "سەرەتا ناوخۆیی",
-				title: "ئینتەرنێت ئارەزوومەندانەیە.",
-				body: "هەموو شتێک لەسەر تۆڕی ناوخۆیی کار دەکات. بێ پەیوەندی هیچ تێبینییەک لەدەست ناچێت."
+			expenses: {
+				name: "خەرجییەکان",
+				kicker: "دابینکەران",
+				title: "هەر وەسڵێک، هەمان ڕۆژ ئەرشیف دەکرێت.",
+				body: "داواکاری دابینکەران لەگەڵ کۆی قەرز و دراو، لیستی کاڵاکان و وێنەی پسووڵە — لە یەک تۆماردا."
 			},
-			sync: {
-				name: "هاوکاتکردن",
-				kicker: "ئامێرەکان",
-				title: "هەموو ئامێرێک. هەمان ڕاستی.",
-				body: "مۆبایل و تابلێت و کۆمپیوتەر هاوکات دەبنەوە هەر کاتێک یەکتر دەبینن."
+			team: {
+				name: "تیم",
+				kicker: "دەستگەیشتن",
+				title: "هەر کەسێک تەنها بەشی خۆی دەبینێت.",
+				body: "دەسەڵات بۆ هەر بەکارهێنەرێک: داهات لە حسابێک بشارەوە، بە یەکێکی تر تەنها نەخۆشەکان بدە. جارێک ڕێک دەخرێت و هەمیشە پارێزراوە."
 			},
-			ownership: {
-				name: "خاوەندارێتی",
-				kicker: "ڕاژەکارەکەت",
-				title: "داتاکانت. ڕاژەکارەکەت.",
-				body: "لە چەند خولەکدا خۆت میوانداری بکە، بە پاڵپشتی شفرەکراو و بێ هەوری هیچ کەسێکی تر."
+			server: {
+				name: "سێرڤەرەکەت",
+				kicker: "خاوەندارێتی",
+				title: "ئاراستەی سێرڤەری خۆت بکە.",
+				body: "ناونیشانێک بنووسە و بچۆ ژوورەوە. داتای کلینیکەکەت لەسەر ئامێرێک دەمێنێت کە خۆت کۆنترۆڵی دەکەیت — بێ ئابوونە و بێ سنوور."
 			}
 		}
 	},
@@ -526,51 +556,57 @@ window.APEXO.I18N = {
 		features: {
 			calendar: {
 				name: "تقویم",
-				kicker: "برنامه‌ریزی",
-				title: "هر یونیت. هر دقیقه.",
-				body: "نوبت‌ها را جابه‌جا کنید، فضاهای خالی را پر کنید و کل مطب را هماهنگ نگه دارید."
+				kicker: "برنامهٔ روز",
+				title: "روز، از پیش مرتب.",
+				body: "بلوک‌های رنگی نوبت‌ها، فیلتر برای هر پزشک و پیگیری‌های باقی‌مانده — همه در یک برگهٔ روز، بدون حدس."
 			},
 			patients: {
 				name: "بیماران",
 				kicker: "پرونده‌ها",
-				title: "یک لمس. تمام داستان.",
-				body: "ادنتوگرام، یادداشت‌ها، رادیوگرافی و سابقه در یک خط زمانی."
+				title: "ده هزار پرونده. یک نگاه.",
+				body: "سن، تلفن، مراجعات، مانده‌حساب و برچسب‌ها در یک ردیف — هر طور بخواهید مرتب کنید و در ثانیه‌ها بیمار بسازید."
 			},
 			charting: {
-				name: "ادنتوگرام",
+				name: "نمودار دندان",
 				kicker: "بالینی",
-				title: "دندان‌ها، نقشه‌برداری‌شده.",
-				body: "ادنتوگرام کامل با وضعیت‌ها، اقدامات و طرح‌های درمان، دندان به دندان."
+				title: "نموداری که همه چیز را به یاد می‌آورد.",
+				body: "دندان‌های دائمی و شیری، دندان به دندان، و هر معاینه بر خط زمانی بالای صفحه."
 			},
-			billing: {
-				name: "پرداخت‌ها",
-				kicker: "صورتحساب",
-				title: "صورتحساب‌هایی که خودشان تسویه می‌شوند.",
-				body: "پرداخت‌های تقسیمی، اقساط، تخفیف‌ها و رسیدها، به هر ارزی."
+			voice: {
+				name: "ثبت صوتی",
+				kicker: "بدون دست",
+				title: "بگو؛ ثبت شد.",
+				body: "شمارهٔ دندان‌ها و وضعیت‌ها را هنگام کار بگویید؛ نمودار خودش پر می‌شود و دستکش‌ها سر جایشان می‌مانند."
+			},
+			notes: {
+				name: "یادداشت‌ها",
+				kicker: "تختهٔ تیم",
+				title: "فهرست کارهای کلینیک، بالاخره دیده می‌شود.",
+				body: "انجام‌نشده، در دست، در انتظار، انجام‌شده — کارهای تکرارشونده و هشدارهای عقب‌افتاده با تیم حرکت می‌کنند."
 			},
 			insights: {
-				name: "تحلیل",
+				name: "تحلیل‌ها",
 				kicker: "اعداد",
-				title: "مطب را در حال نفس کشیدن ببینید.",
-				body: "درآمد، غیبت‌ها و زمان یونیت، همان لحظه اندازه‌گیری می‌شوند."
+				title: "نفس کشیدن مطب را ببینید.",
+				body: "فعالیت نوبت‌ها، پرداخت‌ها در برابر هزینه‌ها، مراجعات ازدست‌رفته و جریان نقدی تجمعی — به تفکیک پزشک و بازه."
 			},
-			offline: {
-				name: "آفلاین",
-				kicker: "اول محلی",
-				title: "اینترنت اختیاری است.",
-				body: "همه‌چیز روی شبکه محلی کار می‌کند. بدون اتصال هیچ یادداشتی از دست نمی‌رود."
+			expenses: {
+				name: "هزینه‌ها",
+				kicker: "تأمین‌کنندگان",
+				title: "هر رسید، همان روز بایگانی.",
+				body: "سفارش‌های تأمین‌کننده با جمع بدهی و پرداختی، فهرست اقلام و عکس فاکتور — در یک دفتر."
 			},
-			sync: {
-				name: "همگام‌سازی",
-				kicker: "دستگاه‌ها",
-				title: "هر دستگاه. همان حقیقت.",
-				body: "گوشی‌ها، تبلت‌ها و رایانه‌ها همان لحظه‌ای که به هم می‌رسند همگام می‌شوند."
+			team: {
+				name: "تیم",
+				kicker: "دسترسی",
+				title: "هر کس دقیقاً بخش خودش را می‌بیند.",
+				body: "مجوز جداگانه برای هر کاربر: درآمد را از یک حساب پنهان کنید و به دیگری فقط بیماران را بدهید. یک بار تنظیم، همیشه رعایت."
 			},
-			ownership: {
-				name: "مالکیت",
-				kicker: "سرور شما",
-				title: "داده‌های شما. سرور شما.",
-				body: "در چند دقیقه میزبانی شخصی، با پشتیبان‌های رمزنگاری‌شده و بدون ابر هیچ‌کس دیگر."
+			server: {
+				name: "سرور شما",
+				kicker: "مالکیت",
+				title: "آن را به سرور خودتان وصل کنید.",
+				body: "نشانی را بنویسید و وارد شوید. دادهٔ کلینیک روی سخت‌افزاری می‌ماند که خودتان کنترل می‌کنید — بی‌اشتراک و بی‌قفل."
 			}
 		}
 	},
@@ -619,51 +655,57 @@ window.APEXO.I18N = {
 		features: {
 			calendar: {
 				name: "Agenda",
-				kicker: "Planning",
-				title: "Chaque fauteuil. Chaque minute.",
-				body: "Glissez vos rendez-vous, comblez les trous et gardez tout le cabinet au rythme."
+				kicker: "La journée",
+				title: "La journée, déjà réglée.",
+				body: "Des rendez-vous colorés, un filtre par praticien et les contrôles à rappeler : une seule feuille, aucune approximation."
 			},
 			patients: {
 				name: "Patients",
 				kicker: "Dossiers",
-				title: "Un geste. Toute l'histoire.",
-				body: "Schéma dentaire, notes, radios et historique sur une seule ligne du temps."
+				title: "Dix mille dossiers. Un regard.",
+				body: "Âge, téléphone, visites, solde et étiquettes sur une ligne : triez comme vous voulez, partagez un QR et créez un patient en secondes."
 			},
 			charting: {
 				name: "Schéma dentaire",
 				kicker: "Clinique",
-				title: "Les dents, cartographiées.",
-				body: "Un odontogramme complet avec états, actes et plans de traitement, dent par dent."
+				title: "Un schéma qui se souvient de tout.",
+				body: "Dents permanentes et temporaires, dent par dent, avec chaque examen tracé sur une frise chronologique."
 			},
-			billing: {
-				name: "Paiements",
-				kicker: "Facturation",
-				title: "Des factures qui se règlent seules.",
-				body: "Paiements fractionnés, échéances, remises et reçus, dans toutes les devises."
+			voice: {
+				name: "Dictée",
+				kicker: "Mains libres",
+				title: "Dites-le. C'est noté.",
+				body: "Dictez numéros de dents et constats pendant que vous soignez. Le schéma se remplit seul ; vos gants restent en place."
+			},
+			notes: {
+				name: "Notes",
+				kicker: "Tableau d'équipe",
+				title: "La liste du cabinet, enfin visible.",
+				body: "À faire, en cours, en attente, fait : tâches récurrentes et rappels en retard avancent avec l'équipe, pas contre elle."
 			},
 			insights: {
-				name: "Analyses",
+				name: "Indicateurs",
 				kicker: "Chiffres",
-				title: "Voyez votre cabinet respirer.",
-				body: "Revenus, absences et temps de fauteuil, mesurés à l'instant."
+				title: "Regardez le cabinet respirer.",
+				body: "Activité des rendez-vous, paiements face aux dépenses, absences et trésorerie cumulée, par praticien et par période."
 			},
-			offline: {
-				name: "Hors ligne",
-				kicker: "Local d'abord",
-				title: "Internet est optionnel.",
-				body: "Tout continue sur le réseau local. Sans connexion, rien ne se perd."
+			expenses: {
+				name: "Dépenses",
+				kicker: "Fournisseurs",
+				title: "Chaque reçu, classé le jour même.",
+				body: "Commandes fournisseurs avec restes à payer et montants réglés, listes d'articles et photo de la facture, dans un seul journal."
 			},
-			sync: {
-				name: "Synchronisation",
-				kicker: "Appareils",
-				title: "Chaque appareil. La même vérité.",
-				body: "Téléphones, tablettes et ordinateurs se synchronisent dès qu'ils se retrouvent."
+			team: {
+				name: "Équipe",
+				kicker: "Accès",
+				title: "Chacun ne voit que sa part.",
+				body: "Des droits par utilisateur : masquez le chiffre d'affaires à un compte, ne donnez que les patients à un autre. Réglé une fois, respecté partout."
 			},
-			ownership: {
-				name: "Propriété",
-				kicker: "Votre serveur",
-				title: "Vos données. Votre serveur.",
-				body: "Hébergez chez vous en quelques minutes, avec sauvegardes chiffrées et le cloud de personne d'autre."
+			server: {
+				name: "Votre serveur",
+				kicker: "Propriété",
+				title: "Pointez-le vers votre serveur.",
+				body: "Saisissez une URL et connectez-vous. Les données du cabinet restent sur un matériel que vous contrôlez : sans abonnement, sans verrou."
 			}
 		}
 	},
@@ -712,51 +754,57 @@ window.APEXO.I18N = {
 		features: {
 			calendar: {
 				name: "Agenda",
-				kicker: "Pianificazione",
-				title: "Ogni poltrona. Ogni minuto.",
-				body: "Trascina gli appuntamenti, riempi i vuoti e tieni tutto lo studio a ritmo."
+				kicker: "La giornata",
+				title: "La giornata, già in ordine.",
+				body: "Appuntamenti colorati, un filtro per dentista e i richiami ancora da fare: un solo foglio, zero incertezze."
 			},
 			patients: {
 				name: "Pazienti",
 				kicker: "Cartelle",
-				title: "Un tocco. Tutta la storia.",
-				body: "Odontogramma, note, radiografie e storico in un'unica linea del tempo."
+				title: "Diecimila cartelle. Uno sguardo.",
+				body: "Età, telefono, visite, saldo e tag in una riga: ordina come vuoi, condividi un QR e crea un paziente in pochi secondi."
 			},
 			charting: {
 				name: "Odontogramma",
-				kicker: "Clinica",
-				title: "Denti, mappati.",
-				body: "Un odontogramma completo con condizioni, prestazioni e piani di cura, dente per dente."
+				kicker: "Clinico",
+				title: "Una cartella che ricorda tutto.",
+				body: "Dentatura permanente e decidua, dente per dente, con ogni visita tracciata su una linea del tempo."
 			},
-			billing: {
-				name: "Pagamenti",
-				kicker: "Fatturazione",
-				title: "Fatture che si saldano da sole.",
-				body: "Pagamenti frazionati, rate, sconti e ricevute, in qualsiasi valuta."
+			voice: {
+				name: "Dettatura",
+				kicker: "A mani libere",
+				title: "Dillo. È registrato.",
+				body: "Dettare numeri dei denti e condizioni mentre lavori: l'odontogramma si compila da solo e i guanti restano su."
+			},
+			notes: {
+				name: "Note",
+				kicker: "Bacheca",
+				title: "La lista dello studio, finalmente visibile.",
+				body: "Da fare, in corso, in attesa, fatto: attività ricorrenti e avvisi scaduti si muovono con il team."
 			},
 			insights: {
 				name: "Analisi",
 				kicker: "Numeri",
-				title: "Guarda lo studio respirare.",
-				body: "Ricavi, assenze e tempo poltrona, misurati sul momento."
+				title: "Guarda respirare lo studio.",
+				body: "Attività degli appuntamenti, incassi contro spese, visite perse e flusso di cassa cumulato, per dentista e periodo."
 			},
-			offline: {
-				name: "Offline",
-				kicker: "Prima in locale",
-				title: "Internet è facoltativo.",
-				body: "Tutto continua in rete locale. Senza connessione non si perde nulla."
+			expenses: {
+				name: "Spese",
+				kicker: "Fornitori",
+				title: "Ogni ricevuta, archiviata lo stesso giorno.",
+				body: "Ordini ai fornitori con totali dovuti e pagati, elenchi di articoli e foto della fattura in un unico registro."
 			},
-			sync: {
-				name: "Sincronizzazione",
-				kicker: "Dispositivi",
-				title: "Ogni dispositivo. La stessa verità.",
-				body: "Telefoni, tablet e computer si allineano appena si incontrano."
+			team: {
+				name: "Team",
+				kicker: "Accessi",
+				title: "Ognuno vede solo la sua parte.",
+				body: "Permessi per utente: nascondi gli incassi a un account, lascia a un altro solo i pazienti. Si imposta una volta e vale sempre."
 			},
-			ownership: {
-				name: "Proprietà",
-				kicker: "Il tuo server",
-				title: "I tuoi dati. Il tuo server.",
-				body: "Ospita in pochi minuti, con backup cifrati e il cloud di nessun altro."
+			server: {
+				name: "Il tuo server",
+				kicker: "Proprietà",
+				title: "Puntalo sul tuo server.",
+				body: "Scrivi l'URL ed entra. I dati dello studio restano su hardware che controlli tu: nessun abbonamento, nessun vincolo."
 			}
 		}
 	},
@@ -805,51 +853,57 @@ window.APEXO.I18N = {
 		features: {
 			calendar: {
 				name: "Takvim",
-				kicker: "Planlama",
-				title: "Her koltuk. Her dakika.",
-				body: "Randevuları sürükleyin, boşlukları doldurun ve tüm kliniği ritimde tutun."
+				kicker: "Gün planı",
+				title: "Gün, çoktan düzende.",
+				body: "Renk kodlu randevular, doktor bazlı filtre ve bekleyen kontroller: tek bir gün sayfası, hiç tahmin yok."
 			},
 			patients: {
 				name: "Hastalar",
 				kicker: "Kayıtlar",
-				title: "Tek dokunuş. Tüm hikâye.",
-				body: "Diş şeması, notlar, röntgenler ve geçmiş tek bir zaman çizelgesinde."
+				title: "On bin dosya. Tek bakış.",
+				body: "Yaş, telefon, ziyaretler, bakiye ve etiketler tek satırda: istediğin gibi sırala ve saniyeler içinde hasta ekle."
 			},
 			charting: {
 				name: "Diş şeması",
 				kicker: "Klinik",
-				title: "Dişler, haritalandı.",
-				body: "Durumlar, işlemler ve tedavi planlarıyla eksiksiz bir odontogram, diş diş."
+				title: "Her şeyi hatırlayan bir şema.",
+				body: "Kalıcı ve süt dişleri, diş diş, her muayene üstteki zaman çizelgesinde."
 			},
-			billing: {
-				name: "Ödemeler",
-				kicker: "Faturalama",
-				title: "Kendi kendine kapanan faturalar.",
-				body: "Parçalı ödemeler, taksitler, indirimler ve makbuzlar, her para biriminde."
+			voice: {
+				name: "Sesli kayıt",
+				kicker: "Eller serbest",
+				title: "Söyle. Kaydedildi.",
+				body: "Çalışırken diş numaralarını ve durumları dikte et. Şema kendi kendine dolar, eldivenler elinde kalır."
+			},
+			notes: {
+				name: "Notlar",
+				kicker: "Ekip panosu",
+				title: "Kliniğin yapılacaklar listesi, sonunda görünür.",
+				body: "Yapılacak, sürüyor, bekliyor, bitti: tekrarlayan işler ve geciken uyarılar ekiple birlikte ilerler."
 			},
 			insights: {
-				name: "Analiz",
+				name: "Analizler",
 				kicker: "Sayılar",
-				title: "Kliniğin nefes alışını görün.",
-				body: "Gelir, gelmeyenler ve koltuk süresi, tam o anda ölçülür."
+				title: "Kliniğin nefes alışını izle.",
+				body: "Randevu hareketi, gelir-gider dengesi, kaçırılan ziyaretler ve kümülatif nakit akışı; doktor ve dönem bazında."
 			},
-			offline: {
-				name: "Çevrimdışı",
-				kicker: "Önce yerel",
-				title: "İnternet isteğe bağlı.",
-				body: "Her şey yerel ağda çalışmaya devam eder. Bağlantı yoksa hiçbir not kaybolmaz."
+			expenses: {
+				name: "Giderler",
+				kicker: "Tedarikçiler",
+				title: "Her fiş, aynı gün dosyada.",
+				body: "Tedarikçi siparişleri, borç ve ödenen toplamlar, kalem listeleri ve faturanın fotoğrafı tek defterde."
 			},
-			sync: {
-				name: "Eşitleme",
-				kicker: "Cihazlar",
-				title: "Her cihaz. Aynı gerçek.",
-				body: "Telefonlar, tabletler ve bilgisayarlar buluşur buluşmaz eşitlenir."
+			team: {
+				name: "Ekip",
+				kicker: "Erişim",
+				title: "Herkes yalnızca kendi kısmını görür.",
+				body: "Kullanıcı başına yetki: bir hesaptan ciroyu gizle, diğerine sadece hastaları ver. Bir kez ayarla, her yerde geçerli."
 			},
-			ownership: {
-				name: "Sahiplik",
-				kicker: "Sunucunuz",
-				title: "Verileriniz. Sunucunuz.",
-				body: "Dakikalar içinde kendi sunucunuzda barındırın; şifreli yedekler, başkasının bulutu yok."
+			server: {
+				name: "Sunucun",
+				kicker: "Sahiplik",
+				title: "Kendi sunucuna bağla.",
+				body: "URL yaz ve giriş yap. Klinik verisi kontrol ettiğin donanımda kalır: abonelik yok, kilit yok."
 			}
 		}
 	},
@@ -898,51 +952,57 @@ window.APEXO.I18N = {
 		features: {
 			calendar: {
 				name: "کیلنڈر",
-				kicker: "شیڈولنگ",
-				title: "ہر کرسی۔ ہر لمحہ۔",
-				body: "اپائنٹمنٹس گھسیٹیں، خالی جگہیں بھریں اور پورے کلینک کو رفتار میں رکھیں۔"
+				kicker: "دن کا شیڈول",
+				title: "دن، پہلے ہی ترتیب میں۔",
+				body: "رنگ دار اپائنٹمنٹس، ہر ڈاکٹر کے لیے فلٹر اور باقی رہنے والے فالو اپس — ایک ہی دن کا شیٹ، کوئی اندازہ نہیں۔"
 			},
 			patients: {
 				name: "مریض",
-				kicker: "ریکارڈ",
-				title: "ایک لمس۔ پوری کہانی۔",
-				body: "ڈینٹل چارٹ، نوٹس، ایکس رے اور تاریخ ایک ہی ٹائم لائن میں۔"
+				kicker: "ریکارڈز",
+				title: "دس ہزار فائلیں۔ ایک نظر۔",
+				body: "عمر، فون، وزٹس، بقایا اور ٹیگز ایک ہی قطار میں — جس ترتیب سے چاہیں دیکھیں اور سیکنڈوں میں مریض شامل کریں۔"
 			},
 			charting: {
-				name: "ڈینٹل چارٹ",
+				name: "دانتوں کا چارٹ",
 				kicker: "کلینیکل",
-				title: "دانتوں کا نقشہ۔",
-				body: "مکمل اوڈونٹوگرام، حالتوں، طریقہ کار اور علاج کے منصوبوں کے ساتھ، دانت بہ دانت۔"
+				title: "ایک چارٹ جو سب کچھ یاد رکھے۔",
+				body: "مستقل اور دودھیا دانت، دانت بہ دانت، اور ہر معائنہ اوپر ٹائم لائن پر۔"
 			},
-			billing: {
-				name: "ادائیگیاں",
-				kicker: "بلنگ",
-				title: "خود نمٹنے والے بل۔",
-				body: "تقسیم شدہ ادائیگیاں، اقساط، رعایتیں اور رسیدیں، کسی بھی کرنسی میں۔"
+			voice: {
+				name: "آواز سے اندراج",
+				kicker: "بغیر ہاتھ",
+				title: "کہہ دیں۔ درج ہو گیا۔",
+				body: "کام کرتے ہوئے دانتوں کے نمبر اور حالت بتائیں؛ چارٹ خود بھر جاتا ہے اور دستانے ہاتھ میں رہتے ہیں۔"
+			},
+			notes: {
+				name: "نوٹس",
+				kicker: "ٹیم بورڈ",
+				title: "کلینک کی فہرستِ کام، آخرکار سامنے۔",
+				body: "کرنا ہے، جاری ہے، انتظار میں، ہو گیا — بار بار آنے والے کام اور تاخیر کی یاد دہانیاں ٹیم کے ساتھ چلتی ہیں۔"
 			},
 			insights: {
-				name: "تجزیات",
-				kicker: "اعداد و شمار",
-				title: "کلینک کی سانس دیکھیں۔",
-				body: "آمدنی، غیر حاضری اور کرسی کا وقت، اسی لمحے ناپا گیا۔"
+				name: "تجزیے",
+				kicker: "اعداد",
+				title: "کلینک کی سانسیں دیکھیں۔",
+				body: "اپائنٹمنٹس کی حرکت، آمدن بمقابلہ اخراجات، چھوٹے ہوئے وزٹس اور مجموعی کیش فلو — ڈاکٹر اور مدت کے حساب سے۔"
 			},
-			offline: {
-				name: "آف لائن",
-				kicker: "پہلے مقامی",
-				title: "انٹرنیٹ اختیاری ہے۔",
-				body: "سب کچھ مقامی نیٹ ورک پر چلتا رہتا ہے۔ کنکشن نہ ہو تو کوئی نوٹ ضائع نہیں ہوتا۔"
+			expenses: {
+				name: "اخراجات",
+				kicker: "سپلائرز",
+				title: "ہر رسید، اسی دن محفوظ۔",
+				body: "سپلائر کے آرڈرز، واجب اور ادا شدہ رقوم، اشیاء کی فہرست اور بل کی تصویر — ایک ہی کھاتے میں۔"
 			},
-			sync: {
-				name: "ہم آہنگی",
-				kicker: "ڈیوائسز",
-				title: "ہر ڈیوائس۔ ایک ہی حقیقت۔",
-				body: "فون، ٹیبلٹ اور کمپیوٹر ملتے ہی ہم آہنگ ہو جاتے ہیں۔"
+			team: {
+				name: "ٹیم",
+				kicker: "رسائی",
+				title: "ہر شخص صرف اپنا حصہ دیکھتا ہے۔",
+				body: "ہر صارف کے لیے الگ اجازت: کسی اکاؤنٹ سے آمدن چھپائیں اور دوسرے کو صرف مریض دیں۔ ایک بار سیٹ، ہمیشہ لاگو۔"
 			},
-			ownership: {
-				name: "ملکیت",
-				kicker: "آپ کا سرور",
-				title: "آپ کا ڈیٹا۔ آپ کا سرور۔",
-				body: "منٹوں میں خود میزبانی کریں، خفیہ شدہ بیک اپ کے ساتھ، کسی اور کا کلاؤڈ نہیں۔"
+			server: {
+				name: "آپ کا سرور",
+				kicker: "ملکیت",
+				title: "اسے اپنے سرور پر لگائیں۔",
+				body: "URL لکھیں اور لاگ اِن ہوں۔ کلینک کا ڈیٹا ایسے ہارڈویئر پر رہتا ہے جو آپ کے کنٹرول میں ہے — نہ سبسکرپشن، نہ پابندی۔"
 			}
 		}
 	}

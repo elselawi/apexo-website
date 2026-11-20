@@ -831,7 +831,7 @@ body.is-ready .railwrap {
 }
 
 .device__screen {
-	aspect-ratio: 430 / 932;
+	aspect-ratio: 1243 / 2209;
 	border-radius: 33px;
 }
 
@@ -865,13 +865,16 @@ body.is-ready .railwrap {
 	display: none;
 }
 
-.copies::before {
+/* soft backdrop under the caption only — never dims the phone above it */
+.copy::before {
 	content: "";
 	position: absolute;
-	inset-inline: 0;
-	bottom: 0;
-	height: 56%;
-	background: linear-gradient(to top, var(--bg) 0%, rgba(7, 8, 11, .96) 34%, rgba(7, 8, 11, .7) 62%, transparent 100%);
+	inset: -38px -46px -22px -46px;
+	z-index: -1;
+	pointer-events: none;
+	background:
+		radial-gradient(92% 120% at 50% 100%, rgba(6, 7, 10, .97) 0%, rgba(6, 7, 10, .92) 38%, rgba(6, 7, 10, .58) 72%, rgba(6, 7, 10, 0) 100%);
+	filter: blur(9px);
 }
 
 .copy {
@@ -1023,20 +1026,12 @@ html[dir="rtl"] .copy__pulse {
 		font-size: 14px;
 		line-height: 1.5;
 	}
-
-	.copies::before {
-		height: 46%;
-	}
 }
 
 /* very short portrait screens: keep the phone and the headline, drop the paragraph */
 @media (max-height: 700px) and (orientation: portrait) {
 	.copy__body {
 		display: none;
-	}
-
-	.copies::before {
-		height: 34%;
 	}
 }
 
@@ -1829,7 +1824,7 @@ html[dir="rtl"] .menu__arrow {
 	}
 
 	.device__screen {
-		aspect-ratio: 16 / 10;
+		aspect-ratio: 2753 / 2064;
 		border-radius: 9px;
 	}
 
@@ -1886,7 +1881,7 @@ html[dir="rtl"] .menu__arrow {
 
 	/* copy panels at the sides */
 
-	.copies::before {
+	.copy::before {
 		display: none;
 	}
 
@@ -2423,6 +2418,19 @@ html[data-lang="ur"] .selfhost__title {
 html[data-lang="ur"] .menu__label {
 	line-height: 1.65;
 	letter-spacing: 0;
+}
+
+/* Nastaliq runs taller: give it room on short landscape windows too */
+@media (max-height: 560px) and (orientation: landscape) {
+	html[data-lang="ur"] .copy__title {
+		font-size: clamp(20px, 2.5vw, 28px);
+		line-height: 1.65;
+	}
+
+	html[data-lang="ur"] .copy__body {
+		font-size: 12.5px;
+		line-height: 1.7;
+	}
 }
 
 html[data-lang="ar"] .copy__title,
