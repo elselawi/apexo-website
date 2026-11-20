@@ -513,6 +513,7 @@ ol {
 	touch-action: pan-y pinch-zoom;
 	-webkit-user-select: none;
 	user-select: none;
+	--gap: 96px;
 }
 
 .stage:focus {
@@ -858,6 +859,10 @@ body.is-ready .railwrap {
 	inset: 0;
 	z-index: 25;
 	pointer-events: none;
+}
+
+.veil {
+	display: none;
 }
 
 .copies::before {
@@ -1889,21 +1894,61 @@ html[dir="rtl"] .menu__arrow {
 		padding-bottom: 0;
 	}
 
+	/* caption veil: full-height, feathered, no visible edges */
+
 	.copy {
 		top: 50%;
 		bottom: auto;
 		transform: translateY(-50%);
-		width: clamp(250px, 21.5vw, 356px);
 		inset-inline: auto;
 		padding: 0;
 	}
 
-	.copy::before {
-		content: "";
+	.copy,
+	.veil {
+		--copy-w: clamp(250px, 21.5vw, 356px);
+	}
+
+	.copy {
+		width: var(--copy-w);
+	}
+
+	.veil {
+		display: block;
 		position: absolute;
-		inset: -96px -58px;
-		z-index: -1;
-		background: radial-gradient(70% 70% at 44% 50%, rgba(7, 8, 11, .97) 0%, rgba(7, 8, 11, .93) 46%, rgba(7, 8, 11, .62) 72%, rgba(7, 8, 11, 0) 100%);
+		inset-block: 0;
+		z-index: 0;
+		opacity: 0;
+		pointer-events: none;
+		background:
+			radial-gradient(58% 46% at 50% 46%, rgba(0, 77, 253, .13), transparent 72%),
+			var(--bg);
+		-webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 46px, #000 calc(100% - 54px), transparent 100%);
+		mask-image: linear-gradient(to bottom, transparent 0, #000 46px, #000 calc(100% - 54px), transparent 100%);
+		transition: opacity .8s var(--ease), width .95s var(--ease);
+	}
+
+	.veil--start {
+		inset-inline-start: 0;
+		width: max(0px, calc(50% + var(--shift, 0px) - var(--slide-w, 600px) / 2));
+	}
+
+	.veil--end {
+		inset-inline-end: 0;
+		width: max(0px, calc(50% - var(--shift, 0px) - var(--slide-w, 600px) / 2));
+	}
+
+	html[dir="rtl"] .veil--start {
+		width: max(0px, calc(50% - var(--shift, 0px) - var(--slide-w, 600px) / 2));
+	}
+
+	html[dir="rtl"] .veil--end {
+		width: max(0px, calc(50% + var(--shift, 0px) - var(--slide-w, 600px) / 2));
+	}
+
+	.stage.is-start .veil--start,
+	.stage.is-end .veil--end {
+		opacity: 1;
 	}
 
 	.copy--start {
@@ -1912,11 +1957,6 @@ html[dir="rtl"] .menu__arrow {
 
 	.copy--end {
 		inset-inline-end: var(--gutter);
-	}
-
-	.copy--end::before {
-		inset: -96px -58px;
-		background: radial-gradient(70% 70% at 56% 50%, rgba(7, 8, 11, .97) 0%, rgba(7, 8, 11, .93) 46%, rgba(7, 8, 11, .62) 72%, rgba(7, 8, 11, 0) 100%);
 	}
 
 	.copy__kicker {

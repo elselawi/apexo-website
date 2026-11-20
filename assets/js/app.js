@@ -148,6 +148,7 @@
 		step: 420,
 		width: 640,
 		copyW: 0,
+		gap: 96,
 		desktop: true,
 		animating: false,
 		moved: false,
@@ -503,6 +504,8 @@
 		const name = fx(f.id, "name");
 
 		dom.stage.style.setProperty("--tint", f.tint);
+		dom.stage.classList.toggle("is-start", i % 2 === 0);
+		dom.stage.classList.toggle("is-end", i % 2 !== 0);
 
 		copies.forEach((el, k) => el.classList.toggle("is-active", k === i));
 		slides.forEach((el, k) => el.classList.toggle("is-active", k === i));
@@ -580,11 +583,12 @@
 		if (!state.desktop) {
 			dom.stage.style.setProperty("--shift", "0px");
 			return;
-		}		const rect = dom.stage.getBoundingClientRect();
+		}
+		const rect = dom.stage.getBoundingClientRect();
 		if (!rect.width) return;
 		const gutter = cssPx(getComputedStyle(document.documentElement).getPropertyValue("--gutter"), 40);
 		const onStart = state.index % 2 === 0;
-		const near = Math.min(gutter + state.copyW + 20, rect.width - gutter - state.width);
+		const near = Math.min(gutter + state.copyW + state.gap, rect.width - gutter - state.width);
 		const left = onStart ? near : rect.width - near - state.width;
 		const shift = (left + state.width / 2 - rect.width / 2) * dirSign();
 		dom.stage.style.setProperty("--shift", shift.toFixed(1) + "px");
@@ -598,14 +602,19 @@
 		state.desktop = desktop;
 
 		if (desktop) {
-			const copyW = clamp(rect.width * 0.215, 248, 356);
+			const gutterPx = cssPx(getComputedStyle(document.documentElement).getPropertyValue("--gutter"), 40);
+			const copyW = clamp(rect.width * 0.215, 250, 356);
+			const gap = clamp(rect.width * 0.075, 56, 120);
 			const chrome = short ? 14 : 42;
 			const heightFactor = short ? 0.97 : 0.95;
 			const fromHeight = (rect.height * heightFactor - chrome) * (16 / 10) + 12;
-			const fromWidth = rect.width * 0.7;
+			const byWidth = rect.width * 0.68;
+			const bySpace = rect.width - gutterPx * 2 - copyW - gap;
 			state.copyW = copyW;
-			state.width = Math.max(300, Math.min(fromHeight, fromWidth));
+			state.gap = gap;
+			state.width = Math.max(280, Math.min(fromHeight, byWidth, bySpace));
 			state.step = state.width * 0.6;
+			dom.stage.style.setProperty("--gap", gap.toFixed(1) + "px");
 			dom.stage.style.setProperty("--shift-y", "0px");
 		} else {
 			const topStrip = 46;
@@ -620,7 +629,7 @@
 			dom.stage.style.setProperty("--shift-y", shiftY.toFixed(1) + "px");
 		}
 
-		dom.rail.style.setProperty("--slide-w", state.width.toFixed(1) + "px");
+		dom.stage.style.setProperty("--slide-w", state.width.toFixed(1) + "px");
 		applyShift();
 		render();
 	}
